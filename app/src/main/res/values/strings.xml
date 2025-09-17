@@ -1,0 +1,34 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">Fubles App</string>
+    <string name="welcome_to_app">Benvenuto in %1$s!</string>
+    <string name="login">Accedi</string>
+    <string name="register">Registrati</string>
+    <string name="discover_and_play">Scopri partite e gioca</string>
+
+    <!-- NUOVE Stringhe per LoginScreen.kt -->
+    <string name="login_title">Accedi</string> <!-- Titolo per la TopAppBar -->
+    <string name="back_button_desc">Indietro</string> <!-- Content description per l'icona indietro -->
+    <string name="login_welcome_message">Accedi al tuo account</string> <!-- Messaggio di benvenuto nella schermata di login -->
+    <string name="email_label">Email</string> <!-- Label per il campo Email -->
+    <string name="password_label">Password</string> <!-- Label per il campo Password -->
+    <string name="hide_password_desc">Nascondi password</string> <!-- Content description per l'icona nascondi password -->
+    <string name="show_password_desc">Mostra password</string> <!-- Content description per l'icona mostra password -->
+    <string name="login_button_text">ACCEDI</string> <!-- Testo per il bottone di Login -->
+    <string name="no_account_register_link">Non hai un account? Registrati</string> <!-- Testo per il link di registrazione -->
+    <!-- Potrebbero servire anche queste per RegisterScreen (anticipiamo) -->
+    <string name="register_title">Registrati</string>
+    <string name="create_account_message">Crea un nuovo account</string>
+    <string name="confirm_password_label">Conferma Password</string>
+    <string name="register_button_text">REGISTRATI</string>
+    <string name="already_have_account_login_link">Hai già un account? Accedi</string>
+    <string name="registration_failed">Registrazione fallita. Riprova.</string>
+    <string name="login_failed">Login fallito. Riprova.</string>
+    <string name="email_already_in_use">L\'indirizzo email è già in uso.</string>
+    <string name="creating_account">Creazione account in corso...</string>
+    <string name="username_label">Username</string>
+    <string name="already_have_account_login">Already have an account? Log in</string>
+    <string name="error_all_fields_required">All fields are required</string>
+    <string name="invalid_email_format">Invalid email format</string>
+    <string name="weak_password">Password must be at least 6 characters long</string>
+    <string name="passwords_do_not_match">Passwords do not match</string>
+</resources>

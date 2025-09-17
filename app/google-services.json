@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "748096594368",
+    "project_id": "fublesapp",
+    "storage_bucket": "fublesapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:748096594368:android:ef1dc7fffac5397c832825",
+        "android_client_info": {
+          "package_name": "com.example.fublesapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDs2asZMuuqtoGlCtd7TlowR5tapYLBHA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
